@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+    
+#wrapper {
+min-width: 375px;
+max-width: 1000px;
+margin-left: auto;
+margin-right: auto;    
+}
+
+header {
+        display: flex;
+        justify-content: center;
+        height: 100px;
+        margin-bottom: 10px;
+        background-color: ;
+        margin-bottom: 10px; 
+		grid-area: header;
+    }     
+    
+nav {
+        background-color: ;
+        margin-bottom: 10px; 
+		grid-area: nav;
+		font-family: Arial, Helvetica, sans-serif;
+    }
+    
+main {
+        background-color: #f5ed68;
+        margin-bottom: 10px; 
+		grid-area: main;
+		font-family: Arial, Helvetica, sans-serif;
+		padding-left: 20px;
+		padding-right: 20px;
+		padding-bottom: 10px;
+		padding-top: 10px;
+    } 
+    
+article {
+        background-color: #e158a0;
+        margin-bottom: 10px; 
+		grid-area: article;
+		font-family: Arial, Helvetica, sans-serif;
+		padding-top: 10px;
+		padding-right: 20px;
+		padding-left: 20px;
+		padding-bottom: 10px;
+    }
+    
+footer {
+        background-color: ;
+		grid-area: footer;
+		font-family: Arial, Helvetica, sans-serif;
+		text-align: center;
+    }    
+    
+p {
+        font-size: 110%;
+        line-height: 125%
+    } 
+	
+p1 {
+        font-size: 10pt;
+		font-family: Arial, Helvetica, sans-serif;
+    }    
+
+    
+h6 {
+        font-size: 105%;
+		padding-left: 15px;
+    }
+
+/* color of navigation bar*/ .topnav {
+  overflow: hidden;
+  background-color: #f5ed68;
+} 
+
+/* color of navigation text*/ .topnav a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* color of navigation bar hover block + text*/ .topnav a:hover {
+  background-color: #e158a0;
+  color: #f5ed68;
+}
+
+.topnav a.active {
+  background-color: #e158a0;
+  color: #f5ed68;
+}
+
+/* hides hamburger menu */ .topnav .icon {
+  display: none;
+}
+
+@media screen and (max-width: 784px) { 
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 784px) { 
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+}
+    
+
+@media screen and (min-width:784px){ 
+	#wrapper {
+		display: grid;
+		grid-template-areas:
+		'header header header header header'
+		'nav nav nav nav nav'
+		'main main main article article' /* gets the article box to sit next to the main box */
+		'footer footer footer footer footer';
+	}
+	}
+</style>
+</head>
+<body>
+
+<div id="wrapper">
+<!--insert logo below-->
+<header><img src="links/logo.svg" /></header>
+<!--navigation tab page/button names-->
+<nav class="topnav" id="myTopnav">
+  <a href="index.html" class="active">Home</a>
+  <a href="page2.html">About</a>
+  <a href="page3.html">Additional Reading</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+  </a>
+    </nav>
+    
+<main>
+    <img src="links/name.jpeg" width="100%"/>
+	
+	<h3>Origins in Subculture and Formation of a Raw Aesthetic</h3>
+    <p>Art Chantry is an influential American graphic designer whose distinctive low-tech and unapologetically raw visual language helped define a generation of design tied to underground music and subculture movements. Born April 9, 1954, in Seattle, Washington, Chantry grew up immersed in the fringe art and DIY culture that would shape his lifelong aesthetic. He earned a bachelor’s degree from Western Washington University in 1978, after which he began producing work that stood apart from the refined polish popular among mainstream commercial designers.</p>
+
+	<h3>Seattle’s Alternative Music Scene and the DIY Ethos</h3>
+    <p>Chantry’s early career was rooted in Seattle’s vibrant alternative music scene. He became Art Director for The Rocket, a free music biweekly, where his collaged posters and layouts captured the raw energy of punk and garage rock culture. Through collaborations with labels such as Sub Pop and Estrus Records, Chantry created hundreds of posters, album covers, logos, and promotional materials for regional bands like Mudhoney, Soundgarden, and The Sonics. His work relied on X-Acto knives, Xerox machines, and hand-placed type, emphasizing manual techniques over computer graphics—a stance that became central to his reputation and influence.</p>
+
+	<h3>Imperfection as Resistance to Corporate Modernism</h3>
+    <p>Rather than shy away from imperfections, Chantry embraced them, using distressed textures, bold typography, and found imagery to evoke a visceral response that reflected the spirit of the communities he served. His aesthetic—often described as gritty, rebellious, and deeply grounded in American folk and popular visual culture—challenged the slick aesthetic dominating corporate design.</p>
+
+	<h3>Institutional Recognition and Cultural Impact</h3>
+    <p>His contributions to graphic design have been recognized by major institutions. Chantry’s work has been exhibited at the Seattle Art Museum, Museum of Modern Art, the Smithsonian, and the Rock and Roll Hall of Fame, underscoring its cultural and artistic significance. In 2017, Chantry received the AIGA Medal, one of the highest honors in the field, acknowledging his “intrepid exploration of subculture visual communication” and his celebration of diverse cultural voices in design.</p> 
+	
+	<h3>Writing, Critique, and Lasting Legacy in Design History</h3>
+    <p>Beyond practice, he has authored impactful books such as Art Chantry Speaks: A Heretic’s History of 20th Century Graphic Design, in which he critiques the profession and champions a broader, more inclusive understanding of graphic history. Chantry’s legacy lies not only in his prolific body of work but also in the generation of designers he inspired to see design as a tool for cultural expression, resistance, and storytelling.</p> 
+    </main>
+
+<article>
+	<img src="links/monstersofink_artchantry.jpg" width="100%"/>
+    <p1><i>A selection of Art Chantry’s work showcasing his raw, DIY aesthetic rooted in punk and underground music culture. Through bold typography, collage, and gritty, lo-fi production, his posters and record graphics reject polished modernism in favor of subcultural energy and visual irreverence.</i></p1>
+	
+	<img src="links/died_young_stayed_pretty.jpeg" width="100%" style="margin-top: 80px"/>
+	<p1><i>Art Chantry’s Died Young, Stayed Pretty poster uses a stark mugshot aesthetic and bold red text to capture punk’s raw energy. Its lo-fi texture and stripped-down typography reflect his commitment to DIY culture and subcultural authenticity.</i></p1>
+	
+	<img src="links/gallery_exhibit.jpg" width="100%" style="margin-top: 80px"/>
+	<p1><i>An exhibition of Art Chantry’s posters in a contemporary gallery, juxtaposing clean architectural space with his raw, DIY punk aesthetic and underscoring his impact on graphic design history.</i></p1>
+    </article>
+    
+<footer>
+    <h6>ASGN-E, Elisa Hodgson</h6>
+    </footer>
+
+</div><!-- This ends the "wrapper"-->
+
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+</body>
+</html>
